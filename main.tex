@@ -1,0 +1,527 @@
+%-------------------------
+% Resume in Latex
+% Author : Niraj Kamal
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+% \addtolength{\oddsidemargin}{-0.4in}
+% \addtolength{\evensidemargin}{-0.4in}
+% \addtolength{\textwidth}{1.19in}
+% \addtolength{\topmargin}{-.4in}
+% \addtolength{\textheight}{1.4in}
+
+% Load necessary packages
+\usepackage{fancyhdr}
+\usepackage{geometry}
+\usepackage{lastpage}
+
+% Set up the page geometry
+\geometry{
+    top=1.2cm,
+    bottom=1.2cm,
+    left=1.2cm,
+    right=1.2cm
+}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+
+\setlength{\footskip}{5pt}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\huge \scshape Niraj Kamal Karunanidhi} \\ \vspace{1pt}
+    %123 Street Name, Town, State 12345 \\ \vspace{1pt}
+    % \small \raisebox{-0.1\height}\faPhone\ +91 7598184337 ~ 
+    \href{mailto:nirajkkamal@gmail.com}{\raisebox{-0.1\height}\faEnvelope\  \underline{nirajkkamal@gmail.com}} ~ \href{https://linkedin.com/in/niraj-kamal-k-31687212a/}{\raisebox{-0.1\height}\faLinkedin\ \underline{Linkedin: Niraj Kamal Karunanidhi}} ~ \href{Tel: 404-449-9773}{\raisebox{-0.1\height}\faPhone\ \underline{404 449 9773}} ~ \href{https://github.com/nirajkamal}{\raisebox{-0.1\height}\faGithub\ \underline{Github: nirajkamal}}
+    \vspace{-4pt}
+    % \vspace{-8pt}
+% \end{center}
+
+% \begin{center}
+    
+\end{center}
+
+% %-----------Research Interests-----------
+% \section{Research Interests}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Computation}{: Perception Algorithms, Machine Learning, Computer Graphics, Computational Geometry, 3D Geometry Processing, Shape Modelling and Analysis, Stochastic Optimization } \\
+%      % \textbf{Developer Tools}{: VS Code, AWS, Google Cloud Platform} \\
+%      \textbf{Robotics}{: Autonomous Vehicles, Auxetic Mechanisms and Meta-materials, Trajectory Prediction, Reinforcement Learning} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-16pt}
+
+
+
+ %-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Georgia Institute of Technology}{Aug 2024 -- Aug 2026 (Expected)}
+      {MS in Computer Science (Computational Perception and Robotics) (GPA - 4.0/4.0)}{Atlanta, USA}
+      \resumeItemListStart
+        \resumeItem{Coursework: Computer Vision, NLP, GPU HW/SW, Vision Language Models, CUDA, ML, Multi Agent Systems.}
+        \resumeItem{Head TA - CS 6492 Shape Grammars; GRA - Shape Computation Lab; Dynamic Simulations Engineer at YJSP.}
+        % \resumeItem{Computer Vision, GPU Architecture, Machine Learning.}
+      \resumeItemListEnd
+  
+    \resumeSubheading
+      {Indian Institute of Technology (IIT) Roorkee}{2016 -- 2021}
+      {Bachelor of Architecture (GPA - 8.07/10.0)}{Roorkee, India}
+      \resumeItemListStart
+          \resumeItem{Computational Design and Graphics; DAAD Scholar; \textit{\textbf{Gold Medalist}} - Inter-IIT Tech (Computer Vision).}
+          \resumeItem{\textbf{\textit{Heritage Awardee}} for 3 consecutive years, for extraordinary curricular, co-curricular and extracurricular activities.}
+      %   % \resumeItem{Overall CGPA - 8.07/10.00, Graduated in \textbf{First Division}.}
+        % \resumeItem{3-times \textbf{IIT Roorkee Heritage Awardee} 2018-20 (Outstanding academic \& extra-curricular excellence)}
+      %   \resumeItem{\textbf{Gold Medalist}, Inter IIT Tech Meet 2018. (Computer Vision - Campus Sustainability Challenge)}
+      %   % \resumeItem{\textbf{Gold Medal and Citation} - DesTech 2017-smart cities research - Annual National Association of Students of Architecture Convention 2017.}
+      %   \resumeItem{\textbf{DAAD Research Scholar} - DAAD STIBET-III Scholarship 2020-21, for research on programmable materials.}
+      %   % \resumeItem{Professional Training Exchange Semester at TU Dresden, Germany.}
+      \resumeItemListEnd
+    % \resumeSubheading
+    %   {Technische Univesitat Dresden}{2019 -- 2020}
+    %   {DAAD Research Scholar}{Dresden, Germany}
+    %   \resumeItemListStart
+    %       \resumeItem{Urban Occupancy detection, crowd simulaitons. Vehicle to vehicle and Vehicle to Infrastructure planning. Smart city planning for Chemnitz and Postdam. Principal Investigator of Project ADAM (Adaptive Robotic materials).}
+    %   %   % \resumeItem{Overall CGPA - 8.07/10.00, Graduated in \textbf{First Division}.}
+    %     % \resumeItem{3-times \textbf{IIT Roorkee Heritage Awardee} 2018-20 (Outstanding academic \& extra-curricular excellence)}
+    %   %   \resumeItem{\textbf{Gold Medalist}, Inter IIT Tech Meet 2018. (Computer Vision - Campus Sustainability Challenge)}
+    %   %   % \resumeItem{\textbf{Gold Medal and Citation} - DesTech 2017-smart cities research - Annual National Association of Students of Architecture Convention 2017.}
+    %   %   \resumeItem{\textbf{DAAD Research Scholar} - DAAD STIBET-III Scholarship 2020-21, for research on programmable materials.}
+    %   %   % \resumeItem{Professional Training Exchange Semester at TU Dresden, Germany.}
+    %   \resumeItemListEnd
+\vspace{-4 pt}
+    \resumeSubHeadingListEnd
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Mercedes-Benz Research and Development - Internship}{Jan 2026 -- Present}
+      {Machine Learning Intern (\textbf{Autonomous Driving})}{San Jose, CA}
+      \resumeItemListStart
+        \resumeItem{Architected E2E autonomous driving: Diffusion-based planner(\textbf{Sys 1}) guided by RAdio, \textbf{Gemma4} reasoning(\textbf{Sys 2})}
+        \resumeItem{Trained a projector on 558K pairs, bridging \textbf{RAdio} to \textbf{Gemma-4} to steer the planner and generate driving rationales}
+        \resumeItem{Built Anomaly Detection based Data optimization pipeline to filter discrepant samples from \textbf{3 million} datapoints.}
+        \resumeItem{Orchestrated ML inference eval workflows on \textbf{GCP} via \textbf{Docker} \& 64-worker parallelism to cut review time by \textbf{75\%}}
+        \resumeItem{Improved perception and object detection accuracy by reducing False Positives by \textbf{80\%} using data filtering.}
+        \resumeItem{Optimized mixed precision fine-tuning for \textbf{DINOv3} and \textbf{SimpleBEV} sensor fusion pipeline with \textbf{AMP}.}
+        % \resumeItem{Built Data optimization pipeline using Anomaly Detection, to filter discrepant samples from \textbf{1.5 million} frames.}
+        % \resumeItem{Improved the accuracy of height-map and object detection decoders by reducing False Positives by \textbf{50} percent.}
+        % % Created 3 Invention Disclosures.
+        % % \resumeItem{Reviewed and debugged code Optimizing  VLM and Perception models using mixed precision inference.}
+        % \resumeItem{Optimized Mixed Precision Fine-tuning for \textbf{DinoV3} and \textbf{SimpleBEV}  model pipeline with AMP for Sensor Fusion.}
+        % % \resumeItem{Optimized  VLM and Perception models using mixed precision inference, Tensor RT and ONNX in the edge.}
+        % % \resumeItem{Implemented Speech and Gesture based Parking Spot Selection system, with custom speech and vision encoders.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {IBM Research - Internship}{May 2025 -- Aug 2025}
+      {Open Source AI Research Intern (\textbf{PyTorch, IBM Foundational Models Stack})}{Raleigh, North Carolina}
+      \resumeItemListStart
+        \resumeItem{Authored 8 lessons and labs for the \href{https://pytorch.org/blog/take-our-new-pytorch-associate-training-at-pytorch-conference-2025/}{\underline{\textit{Official PyTorch Associate Certification course}}} by IBM and PyTorch Foundation.}
+        \resumeItem{Implemented 6 pull requests (\textit{800+ lines each}) in the \textbf{PyTorch Repository} for AMP and ONNX; reviewed 8 PRs.}
+        % \resumeItem{Developed 5+ PyTorch certification lessons (250+ lines each) with quizzes and notebooks, for PyTorch Foundation.}
+        \resumeItem{Built logits-based verification system for new transformer attention decoder implementations in IBM-FMS.}
+        \resumeItem{\textbf{Lightning Talk Speaker}- Developing decoder-based LLMs on IBM-FMS and PyTorch, IBM TechXchange GaTech}
+        
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Mercedes-Benz Research and Development}{Dec 2022 -- Jul 2024}
+      {Software Development Engineer - Autonomous Driving (\textbf{Bronze-Star Awardee})}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{LLM Model Development:} Led proprietary in-house Large Language Model development for code generation, executing \textit{\textbf{parallel distributed training}} on base models using PyTorch and modified Torchtune training in AWS, across 8 Nvidia A100 GPUs. Reduced Simulation design and scenario scripting time from \textit{3 days to 2.5 hours}.}
+        \resumeItem{Developed automatic scenario generation system for ADAS features using stochastic and search-based optimization, trajectory prediction, adversarial RL to create and run \textbf{10,000+ miles} of drive simulations per day.}
+        % \resumeItem{Built stochastic and scenario generation framework and optimizers for Software in Loop (SIL) development in Python and Drivesim. Increased coverage by 35\% and critical event hits by 80\% using reverse trajectory prediction.}
+        \resumeItem{Built a funneled dataset creation framework in Python to convert internal codebase in DSL with 50k+ scripts into chain-of-thought dataset for LLM training. Built hyperparameter optimizer based on available GPU memory.}
+        % \resumeItem{Innovation POC and Keynote Speaker - Built implementations and workflows for \textit{5 patents} in AD/ADAS.}
+      \resumeItemListEnd
+
+    %  \resumeSubheading
+    %   {Shape Computation Lab, Georgia Tech}{Aug 2024 - Dec 2024}
+    %   {Graduate Research Assistant}{Atlanta, GA}
+    %   \resumeItemListStart
+    %     % \resumeItem{Built the \underline{product analytics} framework using Freshpaint and Amplitude.}
+    %     % \resumeItem{Conducted product and competitor analysis, defined events, built dashboards deducing the KPIs, funnels, and metrics for product growth, retention, and churn probabilities for different scenarios. Scaled to \underline{1M MAU from 1000 MAU} in 10 months. \underline{Executed UX research and product development} of 3 products - UniAcco, UniCreds and UniScholars.}
+    %     % \resumeItem{Redesigned, Managed and Released the three products. \underline{Reduced churn by 20\%} and increased conversion by 40\%. }
+    %     \resumeItem{Implemented Shape detection in Python and Rhino3D for pattern matching, and stochastic map generation.}
+    %     \resumeItem{Led the creation of new course - VIP Shape Machine, and mentored 18 students for Spring and Fall 2025.}
+    %     \resumeItem{Served as the Head Teaching Assistant for CS 6492 Shape Grammars for Fall 2025, mentoring 40 students.}
+    % \resumeItemListEnd
+
+    \resumeSubheading
+      {Snaptrude}{May 2022 - Oct 2022}
+      {Product Manager/ Data Scientist}{Bangalore, India}
+      \resumeItemListStart
+        \resumeItem{Team Lead for the \textit{\textbf{\href{https://www.snaptrude.com/}{Building Energy Prediction feature}}}, related R\&D, and Data Analytics from production to feature release. Built building type detection based on model parameters, increasing prediction accuracy by 40\%.  }
+        % \resumeItem{Conducted weekly EDA for new features and built a Logistic Regression classifier on 3D vector data of Buildings.}
+        
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {UniAcco}{Jul 2021 - May 2022}
+      {Product / Product Analyst}{Mumbai, India}
+      \resumeItemListStart
+        % \resumeItem{Built the \underline{product analytics} framework using Freshpaint and Amplitude.}
+        % \resumeItem{Conducted product and competitor analysis, defined events, built dashboards deducing the KPIs, funnels, and metrics for product growth, retention, and churn probabilities for different scenarios. Scaled to \underline{1M MAU from 1000 MAU} in 10 months. \underline{Executed UX research and product development} of 3 products - UniAcco, UniCreds and UniScholars.}
+        % \resumeItem{Redesigned, Managed and Released the three products. \underline{Reduced churn by 20\%} and increased conversion by 40\%. }
+        \resumeItem{\textit{\textbf{Lead UX research, design direction and product development}} of 3 products - UniAcco, UniCreds and UniScholars. Scaled to \textit{\textbf{1 Million MAU from 1000 MAU}} (Monthly Active Users) in 10 months.}
+\vspace{-4 pt}
+    \resumeItemListEnd
+
+
+
+    
+    
+  % \resumeSubHeadingListEnd
+% \vspace{-16pt}
+
+
+
+
+%-----------EDUCATION-----------
+% \section{Education and Academic Positions}
+%   \resumeSubHeadingListStart
+
+    % \resumeSubheading
+    %   {Wissensarchitektur Laboratory, TU Dresden, Germany}{Jan 2020 -- Dec 2020}
+    %   {Research Scholar - Programmable and Robotic Materials}{Dresden, Germany}
+    %   \resumeItemListStart
+    %     \resumeItem{Principal Investigator in Project ADAM (Adaptive and Programmable Architecture and Material Structures).}
+    %     \resumeItem{\textit{\textbf{First-Author Publication} - "Programmable Multi-Layered Auxetic Mechanisms" in Journal of Materials Science".}}
+    % \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Center for Scientific Research, Auroville}{May 2019 -- Jul 2020}
+    %   {Researcher - Computational Energy Optimization and Simulation}{Auroville, Pondicherry}
+    %   \resumeItemListStart
+    %     % \resumeItem{Developed and deployed 20 custom sensor modules using Arduino Node-MCU and logged building performance data of the Humanscapes building project.}
+    %     % \resumeItem{Built a custom analysis algorithm in Python and pandas to analyze sensor data. \underline{Co-Author} of "Humanscapes Habitat - Integrated Design For Sustainable Living"}
+    %     % \resumeItem{Proposed Strategies that reduced the energy cost by 20 \% and water usage by 40 \%. \underline{The project got the Green Solutions Award at the UN COP26 Conference.}}
+    %     \resumeItem{\textbf{Honors}: \textit{Got the Green Solutions Award at the \textbf{UN COP26 Climate Conference} in Glasgow.}}
+    %     \resumeItem{\textbf{Co-Author} of "Humanscapes Habitat - Integrated Design For Sustainable Living". Built optimizers for energy use.}
+    % \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Net Zero Energy Design (NetZED) Laboratory, IITR}{Jun 2018 - Jan 2021}
+    %   {Student Researcher}{IIT Roorkee, India}
+    %   \resumeItemListStart
+    %     % \resumeItem{Developed Computer Vision algorithms for CCTV cameras for occupancy, activity detection, and localization. Built IoT modules to regulate lighting and cooling based on real-time occupancy.}
+    %     % \resumeItem{Developed a robust algorithm in C++ for actuating mechanical louvers in buildings that adapts to local coordinates and sun path.}
+    %     % \resumeItem{Built a louver prototype to validate the algorithm and controlled it via wifi. The louvers increased natural diffused light penetration in the buildings by 35 percent while reducing the thermal load during summers through shading.}
+    %     \resumeItem{Developed Computer Vision algorithms for occupancy, activity detecition, and localization using Yolo V2.}
+    % \resumeItemListEnd
+
+    \resumeSubHeadingListEnd
+    
+% %------RELEVANT COURSEWORK-------
+% \section{Research Interests}
+%     %\resumeSubHeadingListStart
+%         \begin{multicols}{4}
+%             \begin{itemize}[itemsep=-5pt, parsep=3pt]
+%                 \item\small Autonomous Driving
+%                 \item Anomaly Detection
+%                 \item Computational Geometry
+%                 \item Computational Perception
+%                 \item Robotics
+%                 \item Auxetic Mechanisms
+%                 \item Encoders
+%                 \item Trajectory Prediction
+%             \end{itemize}
+%         \end{multicols}
+%         \vspace{2.0\multicolsep}
+%     %\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Publications}
+    
+    \resumeSubHeadingListStart
+        \item
+          \resumeItemListStart
+            \resumeItem{\href{https://doi.org/10.1007/s10853-023-08751-6}{(\textbf{\textit{Journal - Robotics}}) \textbf{Karunanidhi, N.K.}, Sobczyk, M., Wiesenhütter, S. et al. (2023). \underline{Programmable multi-layered auxetic mechanisms. Journal of Materials Science - Springer} 58, 13253–13268.}}
+            
+            \resumeItem{\href{https://www.researchgate.net/publication/372648515_Humanscapes_Habitat_-_Integrated_design_for_sustainable_living_Design_for_adaptive_comfort_for_reduced_operational_energy_consumption}{(\textbf{\textit{Conference - Optimization}}) Ayer, S., Prasad, R., \textbf{Karunanidhi, N.K.} (2022). Humanscapes - Integrated design for sustainable living Design for adaptive comfort for reduced operational energy consumption. PLEA 2022, Santiago} }
+            % https://www.researchgate.net/publication/372648515
+            
+            \resumeItem{\href{http://dx.doi.org/10.13140/RG.2.2.19628.64640}{\textbf{Karunanidhi, N.K.}, Pandit, V., Angural, A. (2017) Destech Start to Smart City. 2017 Annual Conference - National Association of Students of Architecture India. http://dx.doi.org/10.13140/RG.2.2.19628.64640}}
+            
+            \resumeItem{\href{http://dx.doi.org/10.13140/RG.2.2.15920.53768/1}{\textbf{Karunanidhi, N.K.} (2020) Professional Training (Thesis) Report 2020. Indian Institute of Technology Roorkee. http://dx.doi.org/10.13140/RG.2.2.15920.53768/1}}
+            
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+\vspace{-10 pt}
+
+
+
+
+% -----------AWARDS--HONORS-----------
+\section{Awards and Honors}
+    
+    \resumeSubHeadingListStart
+        \item
+          \resumeItemListStart
+              % \resumeItem{Overall CGPA - 8.07/10.00, Graduated in \textbf{First Division}.}
+            \resumeItem{\textbf{Keynote Speaker} - Invited lectures on Autonomous Driving and  Simulation at IIT Roorkee, Georgia Tech.}
+            \resumeItem{\textbf{Bronze star Award} - for innovative and pioneering spirit - Mercedes-Benz Research and Development India.}
+            \resumeItem{3-times \textbf{IIT Roorkee Heritage Awardee} 2018-20 (Outstanding academic \& extra-curricular excellence)}
+            \resumeItem{\textbf{Gold Medalist}, Inter IIT Tech Meet 2018. (Computer Vision). Competed with top 21 teams from other IITs.}
+            % \resumeItem{\textbf{Gold Medal and Citation} - DesTech 2017-smart cities research - Annual National Association of Students of Architecture Convention 2017.}
+            \resumeItem{\textbf{DAAD Research Scholar} - DAAD STIBET-III Scholarship 2020-21, for research on programmable materials.}
+            % \resumeItem{Professional Training Exchange Semester at TU Dresden, Germany.}
+            % \resumeItem{\textbf{Naveen and Anu Jain Excellence Award (2020)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+            % \resumeItem{\textbf{Sumeet Agarwal Annual Excellence Award (2019)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+            \resumeItem{\textbf{United Nations (UN) - Green Solutions Award} at COP26 Glasgow, (among other awards) - for Humanscapes.}
+            % \resumeItem{\textbf{Gold Medal - Best Project on Campus Sustainability (2018)}, Inter IIT Tech Meet 2018. Issued by IIT Bombay.}
+            % \resumeItem{\textbf{Seema and Ajit Gupta Annual Excellence Award (2018)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+            % \resumeItem{\textbf{DesTech Gold Medal} and Honorary Citation - Destech Smart City Poster (2017). Issued by Co-Plug, UK, at the Annual National Association of Students of Architecture Conference, 2017}
+            
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+\vspace{-3 pt}
+
+
+%-----------PROJECTS-----------
+% \section{Experience}
+%   \resumeSubHeadingListStart
+
+%     \resumeSubheading
+%       {Matrix Multiplication and Bitonic Sort Optimization in CUDA}{Jan 2026 -- May 2026}
+%       {Supervisor: Professor Hyesoon Kim}{Georgia Tech, Atlanta}
+%       \resumeItemListStart
+%         \resumeItem{Designed custom CUDA kernel implementation of bitonic sort in V100 GPUs, to sort large arrays in GPUs upto 400 million elements per second.}
+%       \resumeItemListEnd
+
+%     \resumeSubheading
+%       {Visual Odometry for Argoverse dataset}{Jan 2026 -- May 2026}
+%       {Supervisor: Professor Hyesoon Kim}{Georgia Tech, Atlanta}
+%       \resumeItemListStart
+%         \resumeItem{Designed custom CUDA kernel implementation of bitonic sort in V100 GPUs, to sort large arrays in GPUs upto 400 million elements per second.}
+%       \resumeItemListEnd
+
+%  \resumeSubHeadingListEnd
+
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     % \textbf{Languages}{: Python, C++, CUDA, SQL.} \\
+     % \textbf{Developer Tools}{: VS Code, AWS, Google Cloud Platform} \\
+      \textbf{Languages and DevOps}{: Python, C++, CUDA, SQL, Linux, Git, Bash, Docker, GCP, AWS (S3, EC2), TensorRT.} \\
+      \textbf{ML Libraries}{: PyTorch, Torchtune, ONNX, HuggingFace, TensorFlow, NumPy, Pandas, OpenCV, SciPy.} \\
+      \textbf{Deep Learning}{: Transformers (LLM/VLM/VLA), NLP, Computer Vision, Perception, Foundation Model Design.}
+     % {Python, CUDA, Linux, Git, C++, \textbf{PyTorch}, NumPy, ONNX, Torchtune, Docker, GCP, AWS (S3, EC2), SQL, Pandas.} \\
+     % \textbf{Machine Learning}{: Transformers (LLM/VLM), NLP, Computer Vision, Perception and Decision-making.} \\
+    }}
+ \end{itemize}
+
+ \vspace{-13pt}
+
+%-----------AWARDS--HONORS-----------
+% \section{Awards and Honors}
+    
+%     \resumeSubHeadingListStart
+%         \item
+%           \resumeItemListStart
+%              \resumeItem{\textbf{Bronze star Award} - for innovative and pioneering spirit. Issued by Mercedes-Benz Research and Development India.}
+%             \resumeItem{\textbf{Naveen and Anu Jain Excellence Award (2020)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+%             \resumeItem{\textbf{Sumeet Agarwal Annual Excellence Award (2019)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+%             \resumeItem{\textbf{Green Solutions Award} for India (among many other awards) - for Humanscapes. Issued by Construction 21 at the \textbf{COP26 United Nations (UN) Climate Conference} in Glasgow, UK.}
+%             \resumeItem{\textbf{Gold Medal - Best Project on Campus Sustainability (2018)}, Inter IIT Tech Meet 2018. Issued by IIT Bombay.}
+%             \resumeItem{\textbf{Seema and Ajit Gupta Annual Excellence Award (2018)} - for extraordinary curricular, co-curricular and extra-curricular achievements. Issued by IITR Heritage Foundation, IIT Roorkee.}
+%             \resumeItem{\textbf{DesTech Gold Medal} and Honorary Citation - Destech Smart City Poster (2017). Issued by Co-Plug, UK, at the Annual National Association of Students of Architecture Conference, 2017}
+            
+%           \resumeItemListEnd
+          
+%     \resumeSubHeadingListEnd
+
+%  \vspace{-8pt}
+% %
+
+% %-----------SCHOLARSHIPS-----------
+% \section{Scholarships}
+    
+%     \resumeSubHeadingListStart
+%         \item
+%           \resumeItemListStart
+%             \resumeItem{DAAD STIBET III Scholarship. Grant No. 372436}
+%             \resumeItem{Pledge a Dream Fund - IIT Roorkee Heritage Foundation}    
+%           \resumeItemListEnd
+          
+%     \resumeSubHeadingListEnd
+
+%  \vspace{-8pt}
+
+
+% %-----------MEMBERSHIPS-----------
+% \section{Leadership / Extracurricular}
+    
+%     \resumeSubHeadingListStart
+%         \item
+%           \resumeItemListStart
+%             \resumeItem{\textbf{Keynote Speaker}, Paradigms of Autonomous Driving, Cognizance 2024 Guest Lecture Series - IIT Roorkee}
+%             \resumeItem{\textbf{Lecturer (Tech Talk)}, Stochastic and Variational Simulations, AD Academy Lecture Series, Mercedes-Benz R\&D}
+%             \resumeItem{Lead \textbf{Swimmer}, IITR Aquatics Team. Won several medals in Annual Aquatics meets from 2016-2018}
+%             \resumeItem{\textbf{Student Mentor} and Core Team Member - Artificial Intelligence and Electronics Society (ArIES), IITR.}
+%             \resumeItem{\textbf{Product Manager, Student Mentor}, Design Studio - The Design Society of IITR.}
+%             \resumeItem{Co-Convenor - Smart India Hackathon 2019 (Asia's largest Hackathon) at IITR}
+%             \resumeItem{\textbf{Co-founder} of Aero Club, (ArIES) IITR. Finalist in UAV design competition by Boeing, Inter IIT Tech Meet 2016.}
+%             \resumeItem{IIT Roorkee \textbf{Contingent Member, Gold Medalist} - Inter IIT Tech meet 2016, 2018}
+%             \resumeItem{\textbf{Innovation POC} (for patents), \textbf{Learning \& Development POC} - Mercedes Benz R\&D India.}
+            
+%           \resumeItemListEnd
+          
+%     \resumeSubHeadingListEnd
+
+%  \vspace{-8pt}
+
+% %-----------PROGRAMMING SKILLS-----------
+% \section{Technical Skills}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{Languages}{: Python, C++, NVIDIA HSDL, OpenScenario 2.0, HTML/CSS, JavaScript, SQL} \\
+%      % \textbf{Developer Tools}{: VS Code, AWS, Google Cloud Platform} \\
+%      \textbf{Technologies/Frameworks}{: Linux, NVIDIA Drivesim/ Omniverse, Git, AWS - HPC Cloud Computing.} \\
+%      \textbf{Robotics}{: RL, RCNN, Perception and Decision-making algorithms, Software in Loop (SIL), Auxetics, Arduino.} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-17pt}
+
+
+%-----------PRESS COVERAGE-----------
+% \section{Selected Press Coverage}
+%  \begin{itemize}[leftmargin=0.15in, label={}]
+%     \small{\item{
+%      \textbf{DW}{: \href{https://www.dw.com/en/humanscapes-buildings-as-part-of-nature/video-62994668}{https://www.dw.com/en/humanscapes-buildings-as-part-of-nature/video-62994668}} \\
+%      % \textbf{Developer Tools}{: VS Code, AWS, Google Cloud Platform} \\
+%      \textbf{The Hindu}{: \href{https://www.thehindu.com/news/cities/puducherry/aurovilian-gets-award-at-un-climate-conference/article37445743.ece}{https://www.thehindu.com/news/cities/puducherry/aurovilian-gets-award-at-un-climate-conference/article37445743.ece}} \\
+%      \textbf{WatchOut!}{:\href{http://watchout.iitr.ac.in/2018/03/iitr-at-nasa}{http://watchout.iitr.ac.in/2018/03/iitr-at-nasa}} \\
+%      \textbf{WatchOut!}{:\href{http://watchout.iitr.ac.in/2020/12/summer-diaries-TU-Dresden}{http://watchout.iitr.ac.in/2020/12/summer-diaries-TU-Dresden}} \\
+%     }}
+%  \end{itemize}
+%  \vspace{-16pt}
+
+
+
+
+\end{document}
